@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="محفظة كاتب حر — صفحة شخصية تعرض الخدمات، المدونة، وسيلة التواصل ومثال مشروع." />
+  <meta name="author" content="اسم الكاتب" />
+  <title>محفظة كاتب حر — Freelance Writer Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="القائمة الرئيسية">
+      <div class="brand">
+        <h1><span class="accent">Bold</span> Writer</h1>
+        <button id="closeSidebar" class="close-btn" aria-label="إغلاق القائمة">×</button>
+      </div>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#about">عنّي</a></li>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#blog">المدونة</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p class="status">متاح</p>
+        <p class="price">ميزانية العميل: <strong>100 جنيه مصري</strong></p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button id="openSidebar" class="menu-btn" aria-label="فتح القائمة ☰">☰</button>
+        <div class="meta">
+          <p class="category">Startup -Offshore Solutions</p>
+          <time datetime="2025-07-09">نشر في: 2025-07-09</time>
+        </div>
+      </header>
+
+      <section id="home" class="hero">
+        <h2>Bold Freelance Writer Portfolio Website</h2>
+        <p class="hero-desc">
+          تصميم صفحة محفظة كاتب حر تحتوي على: لوحة ألوان جريئة، طباعات نظيفة، تخطيط عصري مع شريط جانبي، وأقسام: الرئيسية، عنّي، الخدمات، تواصل، والمدونة. متجاوب ومحسّن لمحركات البحث.
+        </p>
+
+        <div class="project-card">
+          <h3>مراحل المشروع</h3>
+          <div class="project-details">
+            <div class="left">
+              <span class="badge">متاحة</span>
+            </div>
+            <div class="right">
+              <p class="task-title">Project delivery ✔</p>
+              <p class="task-sub">To deliver the project as agreed</p>
+            </div>
+          </div>
+
+          <div class="meta-row">
+            <div>
+              <p class="label">تاريخ الموعد النهائي</p>
+              <p class="value">10-11-2025</p>
+            </div>
+            <div>
+              <p class="label">ميزانية العميل</p>
+              <p class="value">100 جنيه مصري</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <h3>عنّي</h3>
+        <p>كاتب محتوى حر ذو خبرة في كتابة المقالات، تحسين محركات البحث، وصياغة النصوص التسويقية. أستخدم أسلوباً واضحاً وجريئاً يجذب القارئ.</p>
+      </section>
+
+      <section id="services" class="section">
+        <h3>الخدمات</h3>
+        <ul class="services-list">
+          <li>مقالات SEO طويلة</li>
+          <li>محتوى لصفحات الهبوط</li>
+          <li>تحرير وتدقيق لغوي</li>
+          <li>كتابة مدونات دورية</li>
+        </ul>
+      </section>
+
+      <section id="blog" class="section">
+        <h3>المدونة</h3>
+        <article class="post">
+          <h4>Design a webpage for a Freelance Writer Portfolio</h4>
+          <p>نبذة قصيرة عن تنفيذ تصميم موقع محفظة للكاتب الحر مع تكيّف للموبايل وسرعة تحميل وSEO.</p>
+          <a class="read-more" href="#">اقرأ المزيد</a>
+        </article>
+      </section>
+
+      <section id="contact" class="section contact">
+        <h3>تواصل</h3>
+        <form id="contactForm" action="#" novalidate>
+          <label for="name">الاسم</label>
+          <input id="name" name="name" type="text" required placeholder="اسمك">
+
+          <label for="email">البريد الإلكتروني</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com">
+
+          <label for="message">الرسالة</label>
+          <textarea id="message" name="message" rows="4" required placeholder="ما الذي تحتاجه؟"></textarea>
+
+          <button type="submit" class="btn">أرسل الطلب</button>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <p>© <span id="year"></span> Bold Writer — جميع الحقوق محفوظة.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
